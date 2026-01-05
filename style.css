@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  background: white;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* First gift */
+#giftBox {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#giftBox img {
+  width: 170px;
+  animation: shake 1s infinite;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(4deg); }
+  50% { transform: rotate(-4deg); }
+  75% { transform: rotate(4deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Video */
+#treeVideo {
+  display: none;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 50%;
+  object-fit: contain;
+}
+
+/* Final gift */
+#finalGift {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#finalGift img {
+  width: 180px;
+}
+
+/* Sister image */
+#sisterPic {
+  display: none;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 90px;
+  border-radius: 10px;
+}
+
+/* Text */
+#textBox {
+  display: none;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 70%;
+}
